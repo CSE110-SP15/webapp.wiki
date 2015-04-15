@@ -1,4 +1,3 @@
-Welcome to the webapp wiki!
 ## Getting Started
 Create a project folder
 ```
