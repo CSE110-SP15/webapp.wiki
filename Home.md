@@ -1,6 +1,6 @@
 ## Getting Started
 I'm assuming you're using Linux or Mac.
-Create a project folder
+First, create a project folder
 ```
 mkdir project
 cd project
