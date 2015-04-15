@@ -1,4 +1,5 @@
 ## Getting Started
+I'm assuming you're using Linux or Mac.
 Create a project folder
 ```
 mkdir project
