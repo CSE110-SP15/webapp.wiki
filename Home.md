@@ -26,6 +26,7 @@ npm install -g bower
 ```
 
 ### Install dependencies
+These are located in package.json and bower.json, respectively.
 ```
 npm install
 bower install
