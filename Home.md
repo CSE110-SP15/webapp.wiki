@@ -31,8 +31,14 @@ These are located in package.json and bower.json, respectively.
 npm install
 bower install
 ```
+### Install Gulp for build automation
+This makes repetitive task easier.
+```
+npm install -g gulp
+```
 
-### Run the project
+### Run the project using Gulp
+gulp task are located in `gulpfile.js`
 ```
 gulp serve
 ```
